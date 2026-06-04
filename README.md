@@ -8,8 +8,8 @@ CS student exploring algorithms, systems, and web dev.
 - Write code (most of the time)
 
 ## Tech Stack
-**Languages:** Python, C, C++, C#, Java, SQL
-**Tools:** Git, VS Code
+- **Languages:** Python, C, C++, C#, Java, SQL
+- **Tools:** Git, VS Code
 
 ## Find My Work
 - **Algorithms & Data Structures** — learning projects

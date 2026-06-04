@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey there👋
 
-<!--
-**Opesco23/Opesco23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student exploring algorithms, systems, and web dev.
 
-Here are some ideas to get you started:
+## What I Do
+- Build things that work
+- Break things to learn how they work
+- Write code (most of the time)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+**Languages:** Python, C, C++, C#, Java, SQL
+**Tools:** Git, VS Code
+
+## Find My Work
+- **Algorithms & Data Structures** — learning projects
+- **Web Projects** — React, Node, databases
+- **Experiments** — whatever i'm tinkering with
+
+## Let's Connect
+- Found a bug? Open an issue
+- Have ideas? DM me
+- Want to collaborate? Always down
